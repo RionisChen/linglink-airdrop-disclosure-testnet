@@ -1,0 +1,2 @@
+# Keep published rosters byte-for-byte as exported.
+*.json -text
